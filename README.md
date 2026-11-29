@@ -1,55 +1,45 @@
 # Tumbleworks — Physics Sandbox
 
-[![Tumbleworks](https://make.fun/badge/best-physics-sandbox-game-20261129-0300.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300)
-[![Rank](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/Hunter-donot/makefun-physics-sandbox-01/rank.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300)
-[![Reward](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/Hunter-donot/makefun-physics-sandbox-01/reward.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300)
+[![make.fun · best-physics-sandbox-game-20261129-0300](https://make.fun/badge/best-physics-sandbox-game-20261129-0300.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
+[![rank](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/Hunter-donot/best-physics-sandbox-game-20261129/rank.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
+[![reward](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/Hunter-donot/best-physics-sandbox-game-20261129/reward.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
 
-**Tumbleworks** is a 2D physics sandbox you play in the browser. Build towers,
-bridges, cars and catapults from beams, crates, balls, wheels and ropes, then
-smash them with bombs, wrecking balls and gravity — and rebuild them better.
+Tumbleworks adalah game sandbox fisika 2D yang berjalan langsung di browser. Bangun menara, jembatan, mobil, dan ketapel dari balok, peti, bola, roda, dan tali, lalu hancurkan semuanya dengan bom, wrecking ball, dan gravitasi. Mesin simulasinya ditulis dari nol dengan integrasi Verlet — tanpa library fisika, tanpa network, tanpa build step. Font memakai font sistem dan semua suara dibuat dengan synth WebAudio.
 
-The engine is a from-scratch Verlet simulation: point particles, distance
-sticks that snap under strain, circle collisions, friction and bounce, motor
-wheels and swinging ropes. No physics library, no network, no build step —
-just static files under `game/`, with system fonts and synth sounds made
-live with WebAudio.
+## Cara Main
 
-## How to play
+Buka `game/index.html` di desktop Chrome, atau sajikan folder `game/` dengan server statis. Pilih alat dari toolbar, lalu klik atau drag di area permainan untuk menggunakannya.
 
-Open `game/index.html` in desktop Chrome (or serve `game/` with any static
-server). Pick a tool from the toolbar, then click or drag on the scene.
+## Alat
 
-| Tool | Key | What it does |
+| Alat | Tombol | Cara Pakai |
 | --- | --- | --- |
-| Beam | 1 | Drag to place a wooden beam between two points |
-| Box | 2 | Click to drop a crate |
-| Ball | 3 | Click to drop a heavy ball |
-| Wheel | 4 | Click to drop a motor wheel that drives itself |
-| Rope | 5 | Drag to hang a rope from a pinned point |
-| Pin | 6 | Click a joint to pin it in place, or free it again |
-| Bomb | 7 | Click to plant a bomb with a short fuse |
-| Grab | 8 | Drag bodies around with the mouse |
-| Eraser | 9 | Click or drag to delete parts |
+| Beam | 1 | Drag untuk menaruh balok kayu |
+| Box | 2 | Klik untuk menjatuhkan peti |
+| Ball | 3 | Klik untuk menjatuhkan bola berat |
+| Wheel | 4 | Klik untuk menjatuhkan roda motor yang jalan sendiri |
+| Rope | 5 | Drag untuk menggantung tali |
+| Pin | 6 | Klik sendi untuk mengunci atau melepas |
+| Bomb | 7 | Klik untuk menanam bom |
+| Grab | 8 | Drag untuk memindah benda |
+| Eraser | 9 | Klik atau drag untuk menghapus bagian |
 
-One-click builds: **Tower**, **Bridge**, **Car**, **Dominoes**, **Catapult**.
+Bangunan sekali-klik: Tower, Bridge, Car, Dominoes, Catapult.
 
-Other keys: **Space** pause, **R** rebuild the scene, **C** clear the world.
+Tombol lain: Space untuk jeda, R untuk membangun ulang scene, C untuk membersihkan dunia.
 
-## Challenges
+## Tantangan
 
-- **Bridge the Gap** (+500): hold 3 crates on a bridge over the gap for 5 seconds.
-- **Knock 'Em Down** (+350): topple all 3 red targets off the ledge.
-- **Score a Goal** (+400): drop a ball into the hoop on the right.
+- **Bridge the Gap** — +500: tahan 3 peti di jembatan selama 5 detik.
+- **Knock 'Em Down** — +350: jatuhkan 3 target merah dari tebing.
+- **Score a Goal** — +400: masukkan bola ke keranjang kanan.
 
-Your score and best score show in the toolbar; the challenge panel tracks
-each goal with a tick and a progress bar.
+Skor dan skor terbaik tampil di toolbar.
 
-## Screenshots
+## Screenshot
 
-The four screenshots in `screenshots/` are real renders of this game,
-captured headless: the cover, a build in progress, a collapse, and play.
+Empat screenshot di folder `screenshots/` adalah render asli dari game ini.
 
 ## Entry
 
-This game was built for the make.fun bounty
-[best-physics-sandbox-game-20261129-0300](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300).
+Game ini dibuat untuk bounty make.fun [best-physics-sandbox-game-20261129-0300](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300).
