@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tumbleworks — Physics Sandbox</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="toolbar">
+  <div class="trow">
+    <div class="brand">TUMBLE<span>WORKS</span></div>
+    <div class="group" id="tools" aria-label="Build tools"></div>
+    <div class="group hud">
+      <span>SCORE <b id="hud-score">0</b></span>
+      <span>BEST <b id="hud-best">0</b></span>
+      <span>TIME <b id="hud-time">0:00</b></span>
+    </div>
+    <div class="group actions">
+      <button id="btn-pause" type="button">Pause</button>
+      <button id="btn-reset" type="button">Reset</button>
+      <button id="btn-clear" type="button">Clear</button>
+      <button id="btn-sound" type="button">Sound: On</button>
+    </div>
+  </div>
+  <div class="trow trow-presets">
+    <span class="row-label">QUICK BUILDS</span>
+    <div class="group" id="presets" aria-label="One-click builds"></div>
+    <span class="row-hint">Build it, break it, rebuild it better.</span>
+  </div>
+</header>
+<main id="stage">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <aside id="challenges">
+    <h2>CHALLENGES</h2>
+    <div class="challenge" id="ch-bridge">
+      <span class="tick">&#10003;</span>
+      <div class="ch-body">
+        <b>Bridge the Gap</b>
+        <span>Hold 3 crates on the bridge for 5s</span>
+        <i class="prog"><i id="bridge-prog"></i></i>
+      </div>
+      <span class="pts">+500</span>
+    </div>
+    <div class="challenge" id="ch-knock">
+      <span class="tick">&#10003;</span>
+      <div class="ch-body">
+        <b>Knock 'Em Down</b>
+        <span>Topple all 3 red targets off the ledge</span>
+      </div>
+      <span class="pts">+350</span>
+    </div>
+    <div class="challenge" id="ch-goal">
+      <span class="tick">&#10003;</span>
+      <div class="ch-body">
+        <b>Score a Goal</b>
+        <span>Drop a ball into the hoop on the right</span>
+      </div>
+      <span class="pts">+400</span>
+    </div>
+    <p class="hint" id="tool-hint">Drag to place a wooden beam</p>
+    <p class="hint keys">Keys 1-9 tools &middot; Space pause &middot; R reset &middot; C clear</p>
+  </aside>
+  <div id="toast"></div>
+</main>
+<noscript><p style="color:#fff;padding:20px">Tumbleworks needs JavaScript to run.</p></noscript>
+<script src="src/config.js"></script>
+<script src="src/physics.js"></script>
+<script src="src/materials.js"></script>
+<script src="src/tools.js"></script>
+<script src="src/challenges.js"></script>
+<script src="src/effects.js"></script>
+<script src="src/render.js"></script>
+<script src="src/shots.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>

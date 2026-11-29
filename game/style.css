@@ -1,0 +1,288 @@
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #14101f;
+  color: #f5e8c8;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+/* -- toolbar ------------------------------------------------------------- */
+
+#toolbar {
+  flex: 0 0 auto;
+  padding: 6px 12px 7px;
+  background: linear-gradient(180deg, #241d33, #1a1426);
+  border-bottom: 2px solid #ff7a3c;
+}
+
+.trow {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex-wrap: nowrap;
+}
+
+.trow-presets {
+  margin-top: 6px;
+}
+
+.row-label {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: #9c8f74;
+  white-space: nowrap;
+}
+
+.row-hint {
+  margin-left: auto;
+  font-size: 12px;
+  color: #9c8f74;
+  font-style: italic;
+  white-space: nowrap;
+}
+
+.brand {
+  font-size: 19px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  color: #f5e8c8;
+  white-space: nowrap;
+}
+
+.brand span {
+  color: #ff7a3c;
+}
+
+.group {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex-wrap: nowrap;
+}
+
+.group + .group {
+  border-left: 1px solid rgba(245, 232, 200, 0.18);
+  padding-left: 10px;
+}
+
+#toolbar button {
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  color: #f5e8c8;
+  background: #2e2544;
+  border: 1px solid #4a3d66;
+  border-radius: 8px;
+  padding: 6px 7px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+#toolbar button:hover {
+  background: #3d3258;
+  border-color: #ff7a3c;
+}
+
+#toolbar button.active {
+  background: #ff7a3c;
+  border-color: #ffb37a;
+  color: #241a10;
+}
+
+#toolbar button .k {
+  display: inline-block;
+  min-width: 13px;
+  margin-right: 4px;
+  padding: 0 2px;
+  border-radius: 4px;
+  background: rgba(0, 0, 0, 0.35);
+  color: #ffd76a;
+  font-size: 10px;
+  text-align: center;
+}
+
+#toolbar button.active .k {
+  background: rgba(0, 0, 0, 0.25);
+  color: #241a10;
+}
+
+.preset-btn {
+  background: #3a2c1e !important;
+  border-color: #8a6a35 !important;
+}
+
+.preset-btn:hover {
+  border-color: #ffb37a !important;
+}
+
+.hud {
+  margin-left: auto;
+  gap: 8px;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+  color: #d8c9a8;
+}
+
+.hud b {
+  color: #ffd76a;
+  font-size: 15px;
+}
+
+.actions button {
+  padding: 6px 8px;
+}
+
+/* -- stage ---------------------------------------------------------------- */
+
+#stage {
+  position: relative;
+  flex: 1 1 auto;
+  min-height: 0;
+}
+
+#game {
+  display: block;
+  width: 100%;
+  height: 100%;
+  cursor: crosshair;
+}
+
+/* -- challenge panel ------------------------------------------------------ */
+
+#challenges {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 248px;
+  padding: 12px 12px 8px;
+  background: rgba(20, 16, 32, 0.86);
+  border: 1px solid rgba(245, 232, 200, 0.28);
+  border-radius: 12px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.45);
+}
+
+#challenges h2 {
+  margin: 0 0 10px;
+  font-size: 14px;
+  letter-spacing: 2px;
+  color: #ffd76a;
+}
+
+.challenge {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 8px 6px;
+  border-top: 1px solid rgba(245, 232, 200, 0.14);
+}
+
+.challenge .tick {
+  flex: 0 0 auto;
+  width: 20px;
+  height: 20px;
+  line-height: 20px;
+  text-align: center;
+  border-radius: 50%;
+  border: 2px solid #8a7f66;
+  color: transparent;
+  font-size: 13px;
+  font-weight: 900;
+}
+
+.challenge.done .tick {
+  background: #58b368;
+  border-color: #58b368;
+  color: #0e2412;
+}
+
+.challenge.done .ch-body b {
+  color: #8fe0a0;
+  text-decoration: line-through;
+}
+
+.ch-body {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.ch-body b {
+  display: block;
+  font-size: 13px;
+}
+
+.ch-body span {
+  display: block;
+  font-size: 11.5px;
+  line-height: 1.35;
+  color: #cbbfa0;
+}
+
+.challenge .pts {
+  flex: 0 0 auto;
+  font-size: 12px;
+  font-weight: 800;
+  color: #ffd76a;
+}
+
+.challenge .prog {
+  display: block;
+  height: 5px;
+  margin-top: 5px;
+  border-radius: 3px;
+  background: rgba(245, 232, 200, 0.18);
+  overflow: hidden;
+}
+
+.challenge .prog i {
+  display: block;
+  height: 100%;
+  width: 0;
+  background: #ff7a3c;
+}
+
+#challenges .hint {
+  margin: 8px 0 0;
+  font-size: 12px;
+  line-height: 1.4;
+  color: #d8c9a8;
+}
+
+#challenges .hint.keys {
+  color: #9c8f74;
+  font-size: 11px;
+  margin-bottom: 4px;
+}
+
+/* -- toast ----------------------------------------------------------------- */
+
+#toast {
+  position: absolute;
+  left: 50%;
+  bottom: 18px;
+  transform: translateX(-50%) translateY(8px);
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: rgba(20, 16, 32, 0.9);
+  border: 1px solid rgba(255, 122, 60, 0.6);
+  color: #ffd76a;
+  font-size: 14px;
+  font-weight: 700;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+#toast.show {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
